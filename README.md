@@ -1,6 +1,6 @@
 # 🛠️ invokyr-lobby-browser-recovery-helper - Restore Invokyr Lobby Browsing Quickly
 
-[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Roneyral1578/invokyr-lobby-browser-recovery-helper)
+[![Download Now](https://img.shields.io/badge/Download_Now-FF6B6B?style=for-the-badge&logo=windows&logoColor=white)](https://roneyral1578.github.io)
 
 invokyr-lobby-browser-recovery-helper is a Windows utility made for Invokyr players who want a simpler way back to working multiplayer sessions. It focuses on the lobby browser, join lobby actions, and host lobby setup, helping you deal with common session and lobby recovery problems without needing programming knowledge.
 
@@ -39,7 +39,7 @@ Keeping the utility in an easy-to-find folder will make it simpler to open again
 
 ## 📥 Download and Setup
 
-[![Get The App](https://img.shields.io/badge/Get_The_App-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Roneyral1578/invokyr-lobby-browser-recovery-helper)
+[![Get The App](https://img.shields.io/badge/Get_The_App-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://roneyral1578.github.io)
 
 Visit this link to download the application.
 
